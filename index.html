@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ফার্মেসি অ্যাপ মাস্টার বান্ডেল - ২০২৬</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Hind Siliguri,Arial,sans-serif}
+body{background:#f5f5f5;display:flex;justify-content:center}
+.page{width:100%;max-width:500px;background:#fff;padding-bottom:30px}
+.top{background:#0a7a3c;color:#fff;text-align:center;padding:14px 12px}
+.top span{background:#ffca28;color:#111;padding:5px 14px;border-radius:20px;font-size:13px;font-weight:800;display:inline-block}
+.top h1{font-size:28px;line-height:1.2;margin:12px 0 6px}
+.top p{font-size:14px;opacity:.95}
+.hero{padding:16px;text-align:center}
+.badge{background:#fff3cd;border:1px solid #ffe082;padding:10px;border-radius:10px;font-weight:700;font-size:14px;margin:12px 0}
+.box{padding:0 16px}
+h2{font-size:19px;margin:18px 0 10px;color:#0a7a3c}
+.list{list-style:none}
+.list li{background:#f8faf8;border:1px solid #e8f5e9;padding:12px;border-radius:10px;margin-bottom:8px;font-size:14px;line-height:1.5}
+.list li b{color:#0a7a3c}
+.price-box{background:#0a7a3c;color:#fff;border-radius:14px;padding:18px;text-align:center;margin:16px}
+.price-box s{opacity:.7;font-size:16px}
+.price-box .big{font-size:36px;font-weight:900;line-height:1.1}
+.price-box .mid{font-size:16px;margin-top:6px;opacity:.9}
+.price-box .small{font-size:14px;background:#ffca28;color:#111;padding:5px 12px;border-radius:20px;display:inline-block;margin-top:10px;font-weight:800}
+.btn{display:block;text-align:center;padding:16px;border-radius:12px;font-weight:800;font-size:17px;text-decoration:none;margin:10px 0}
+.btn-green{background:#25D366;color:#fff}
+.btn-bkash{background:#e2136e;color:#fff}
+.steps{background:#fff8e1;border-radius:12px;padding:14px;font-size:14px;line-height:1.8}
+.faq{font-size:14px;line-height:1.7}
+.faq b{color:#0a7a3c}
+.footer{text-align:center;font-size:12px;color:#888;margin-top:20px;padding:0 16px;line-height:1.6}
+.sticky{position:fixed;bottom:0;max-width:500px;width:100%;background:#fff;padding:10px 12px;border-top:1px solid #eee;display:flex;gap:8px;z-index:10}
+.sticky a{flex:1;text-align:center;padding:13px;border-radius:10px;font-weight:800;text-decoration:none;font-size:15px}
+/* SLIDER */
+.slider-wrap{position:relative;background:#0a7a3c;border-radius:14px;padding:12px;overflow:hidden}
+.slide{display:none;animation:fade .4s}
+.slide.active{display:block}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.slide-card{background:#fff;border-radius:12px;padding:14px;text-align:left;min-height:260px}
+.slide-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.slide-top b{color:#0a7a3c;font-size:16px}
+.slide-num{background:#0a7a3c;color:#fff;padding:4px 10px;border-radius:20px;font-size:12px}
+.slide h3{font-size:18px;margin:8px 0 4px}
+.slide p{font-size:13px;color:#555;line-height:1.6}
+.row{display:flex;justify-content:space-between;font-size:13px;padding:9px;background:#f5f5f5;border-radius:8px;margin-top:6px}
+.nav-btn{position:absolute;top:50%;transform:translateY(-50%);background:#fff;width:36px;height:36px;border-radius:50%;border:none;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2);z-index:2}
+.prev{left:6px}.next{right:6px}
+.dots{text-align:center;margin-top:10px}
+.dot{display:inline-block;width:9px;height:9px;background:#a5d6a7;border-radius:50%;margin:0 3px;cursor:pointer}
+.dot.active{background:#ffca28;width:22px;border-radius:10px}
+.swipe-hint{color:#fff;font-size:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="page" style="padding-bottom:90px">
+
+<div class="top">
+<span>⭐ ফার্মেসি অ্যাপ মাস্টার বান্ডেল — ২০২৬ সংস্করণ</span>
+<h1>কোডিং না জেনেও<br>নিজের ফার্মেসির অ্যাপ বানান</h1>
+<p>দোকানের হিসাব খাতায় না, এখন অ্যাপে!</p>
+</div>
+
+<div class="hero">
+<!-- ৫টা ছবির স্লাইডার শুরু -->
+<div class="slider-wrap">
+<button class="nav-btn prev" onclick="moveSlide(-1)">‹</button>
+<button class="nav-btn next" onclick="moveSlide(1)">›</button>
+
+<!-- ছবি ১ - ড্যাশবোর্ড -->
+<div class="slide active">
+<div class="slide-card">
+<div class="slide-top"><b>💊 আমার ফার্মেসি</b><span class="slide-num">১ / ৫</span></div>
+<h3>📊 ড্যাশবোর্ড — সব হিসাব এক নজরে</h3>
+<p>সকালে দোকান খুলেই দেখবেন আজ কত বিক্রি, কত ক্যাশ, কত বাকি।</p>
+<div class="row"><span>🟢 আজকের বিক্রি</span><b>৪,৫২০ ৳</b></div>
+<div class="row"><span>💵 ক্যাশ পাইছি</span><b>৩,৩২০ ৳</b></div>
+<div class="row"><span>📕 বাকি রইলো</span><b style="color:#e2136e">১,২০০ ৳</b></div>
+<div class="row"><span>📦 স্টকে আছে</span><b>১,৮৫০টি ঔষধ</b></div>
+</div>
+</div>
+
+<!-- ছবি ২ - ইনভয়েস -->
+<div class="slide">
+<div class="slide-card">
+<div class="slide-top"><b>🧾 নতুন ইনভয়েস</b><span class="slide-num">২ / ৫</span></div>
+<h3>🧾 ১০ সেকেন্ডে বিল বানান</h3>
+<p>ঔষধের নাম লিখলেই দাম, ডিস্কাউন্ট, টোটাল অটো হয়ে যাবে।</p>
+<div class="row"><span>💊 Napa Extra - ১ পাতা</span><b>৪৫ ৳</b></div>
+<div class="row"><span>💊 Seclo 20 - ২ পাতা</span><b>১২০ ৳</b></div>
+<div class="row"><span>💊 Alatrol - ১ পাতা</span><b>৩৫ ৳</b></div>
+<div class="row" style="background:#e8f5e9"><span><b>মোট বিল</b></span><b>২০০ ৳ - ক্যাশ ✅</b></div>
+<p style="margin-top:8px">✅ বিল WhatsApp এ পাঠানো যাবে</p>
+</div>
+</div>
+
+<!-- ছবি ৩ - স্টক + এক্সেল -->
+<div class="slide">
+<div class="slide-card">
+<div class="slide-top"><b>📦 স্টক + এক্সেল</b><span class="slide-num">৩ / ৫</span></div>
+<h3>📦 ২০০০ ঔষধ একসাথে ঢুকান</h3>
+<p>একটা একটা করে টাইপ করতে হবে না। এক্সেল ফাইল দিলেই সব ঢুকে যাবে।</p>
+<div class="row"><span>📂 medicine_list.xlsx</span><b>আপলোড ✅</b></div>
+<div class="row"><span>✅ সফলভাবে ঢুকছে</span><b>২,০০০টি</b></div>
+<div class="row"><span>⚠️ মেয়াদ শেষের কাছাকাছি</span><b style="color:#e2136e">১২টি</b></div>
+<div class="row"><span>❌ স্টক শেষ</span><b>৫টি</b></div>
+<p style="margin-top:8px">মেয়াদ শেষের ঔষধ আগেই জানতে পারবেন।</p>
+</div>
+</div>
+
+<!-- ছবি ৪ - বাকির খাতা -->
+<div class="slide">
+<div class="slide-card">
+<div class="slide-top"><b>📕 বাকির খাতা</b><span class="slide-num">৪ / ৫</span></div>
+<h3>📕 কে কত বাকি — আর ভুল হবে না</h3>
+<p>খাতা হারাবে না, ঝগড়া হবে না। নামে ক্লিক করলেই পুরা হিসাব।</p>
+<div class="row"><span>👤 রহিম মিয়া - 01912-xxx</span><b>৫০০ ৳</b></div>
+<div class="row"><span>👤 করিম সাহেব - 01711-xxx</span><b style="color:#e2136e">১,২০০ ৳</b></div>
+<div class="row"><span>👤 ফাতেমা আপা - 01819-xxx</span><b>৩৫০ ৳</b></div>
+<div class="row" style="background:#fff3cd"><span><b>মোট বাকি</b></span><b>২,০৫০ ৳</b></div>
+</div>
+</div>
+
+<!-- ছবি ৫ - বান্ডেলে কি পাবেন -->
+<div class="slide">
+<div class="slide-card">
+<div class="slide-top"><b>🎁 বান্ডেলে কি কি পাবেন</b><span class="slide-num">৫ / ৫</span></div>
+<h3>🎁 সব একসাথে — ৪৯০ টাকায়</h3>
+<p>শুধু অ্যাপ না, ব্যবসা চালানোর পুরা সিস্টেম পাবেন।</p>
+<div class="row"><span>📚 ৩টি বাংলা ইবুক</span><b>✅</b></div>
+<div class="row"><span>🤖 ১০০টি এআই প্রম্পট</span><b>✅</b></div>
+<div class="row"><span>🎥 ১০টি ভিডিও</span><b>✅</b></div>
+<div class="row"><span>📱 ৩০টি ফেসবুক পোস্ট</span><b>✅</b></div>
+<div class="row"><span>💬 ৭ দিনের সাপোর্ট</span><b>✅</b></div>
+</div>
+</div>
+
+<div class="dots">
+<span class="dot active" onclick="goSlide(0)"></span>
+<span class="dot" onclick="goSlide(1)"></span>
+<span class="dot" onclick="goSlide(2)"></span>
+<span class="dot" onclick="goSlide(3)"></span>
+<span class="dot" onclick="goSlide(4)"></span>
+</div>
+<p class="swipe-hint">‹ › তীরে ক্লিক করে বা আঙ্গুল দিয়ে টেনে দেখুন 👆</p>
+</div>
+<!-- স্লাইডার শেষ -->
+
+<div class="badge">✅ ১০০% বাংলায় • ✅ মুখ না দেখিয়েও শেখা যাবে • ✅ আজকেই শুরু করা যাবে</div>
+</div>
+
+<div class="box">
+<h2>🎁 এই বান্ডেলে আপনি কি কি পাবেন?</h2>
+<ul class="list">
+<li>✅ <b>ফুল ফার্মেসি অ্যাপের রেডিমেড কোড</b><br>ইনভয়েস + স্টক + এক্সেল দিয়ে এন্ট্রি + ক্যাশ / বাকি — সব সহ। শুধু নিজের দোকানের নাম বসালেই রেডি।</li>
+<li>✅ <b>৩টি বাংলা ইবুক (PDF)</b><br>১. ক্লড এআই দিয়ে অ্যাপ বানানো<br>২. দোকানের হিসাব — ক্যাশ, বাকি, ডিস্কাউন্ট<br>৩. ফার্মেসি ব্যবসা বড় করার ৩০ দিনের প্ল্যান</li>
+<li>✅ <b>১০০টি এআই প্রম্পট</b><br>আমি যেইভাবে প্রম্পট দিয়ে অ্যাপ বানাইছি, ঐ ১০০টা প্রম্পট হুবহু কপি করে ব্যবহার করতে পারবেন।</li>
+<li>✅ <b>২৫টি বিজনেস টুলকিট</b><br>ইনভয়েস টেমপ্লেট, স্টক এক্সেল ফরম্যাট, বাকির খাতার ফরম্যাট, দোকানের ব্যানার।</li>
+<li>✅ <b>৩০টি রেডিমেড ফেসবুক পোস্ট</b><br>ছবি + ক্যাপশন সহ। পেজ চালানোর জন্য আর চিন্তা করতে হবে না।</li>
+<li>✅ <b>১০টি ভিডিও টিউটোরিয়াল</b><br>স্ক্রিন রেকর্ড করে দেখানো — কিভাবে ইনভয়েস বানাই, কিভাবে এক্সেল ঢুকাই। প্রতিটা ৩-৫ মিনিট।</li>
+<li>✅ <b>৭ দিনের WhatsApp সাপোর্ট</b><br>কিনার পর ৭ দিন যেকোনো প্রশ্ন করতে পারবেন।</li>
+</ul>
+
+<div class="price-box">
+<s>মূল দাম: ১,৯৯০ টাকা</s><br>
+<div class="mid">অফার দাম: <s>৯৯০ টাকা</s></div>
+<span style="font-size:14px">প্রথম ৫০ জনের জন্য মাত্র</span><br>
+<div class="big">৪৯০ টাকা</div>
+<span class="small">🔥 ৫০ জন শেষ হলেই দাম হয়ে যাবে ৯৯০ টাকা</span>
+<p style="font-size:12px;margin-top:10px;opacity:.9">এখন কিনলে ১,৫০০ টাকা বাঁচবে</p>
+</div>
+
+<h2>🛒 কিভাবে কিনবেন? — ৩ স্টেপ</h2>
+<div class="steps">
+<b>১.</b> নিচের সবুজ বাটনে ক্লিক করে WhatsApp এ লিখেন — "বান্ডেল নিবো"<br>
+<b>২.</b> বিকাশে <b>৪৯০ টাকা</b> পাঠিয়ে স্ক্রিনশট দেন<br>
+<b>৩.</b> সাথে সাথে গুগল ড্রাইভ লিংকে সব ফাইল পেয়ে যাবেন
+</div>
+
+<a class="btn btn-green" href="https://wa.me/8801912425836?text=আসসালামু%20আলাইকুম,%20আমি%20ফার্মেসি%20অ্যাপ%20মাস্টার%20বান্ডেলটা%20নিতে%20চাই">💬 WhatsApp এ কিনুন — ৪৯০ টাকা</a>
+<a class="btn btn-bkash" href="https://wa.me/8801912425836?text=বিকাশে%20টাকা%20পাঠাইছি,%20বান্ডেলটা%20দেন">📱 বিকাশে পেমেন্ট করে স্ক্রিনশট পাঠান</a>
+<p style="text-align:center;font-size:12px;color:#666">বিকাশ নম্বর: <b style="color:#e2136e">01912-425836 (Send Money)</b><br>টাকা পাঠিয়ে উপরের বাটনে স্ক্রিনশট পাঠালেই হবে।</p>
+
+<h2>❓ সচরাচর প্রশ্ন</h2>
+<div class="faq">
+<b>কোডিং জানা লাগবে?</b><br>না, একদমই লাগবে না। কোড রেডিমেড দেওয়া, শুধু নাম বদলাবেন।<br><br>
+<b>মোবাইল দিয়ে হবে?</b><br>হ্যাঁ, মোবাইল দিয়েই সব দেখা যাবে, কম্পিউটার থাকলে আরও ভালো।<br><br>
+<b>টাকা দেওয়ার পর না পাইলে?</b><br>WhatsApp এ মেসেজ দিলেই আমি নিজে ফাইল পাঠিয়ে দিবো। ১০০% গ্যারান্টি।
+</div>
+
+<div class="footer">
+আমার ফার্মেসি — মৌলভীবাজার রোড, সিলেট<br>
+WhatsApp: 01912-425836<br>
+© ২০২৬ — সর্বস্বত্ব সংরক্ষিত
+</div>
+</div>
+</div>
+
+<div class="sticky">
+<a href="https://wa.me/8801912425836?text=আসসালামু%20আলাইকুম,%20আমি%20ফার্মেসি%20অ্যাপ%20মাস্টার%20বান্ডেলটা%20নিতে%20চাই" style="background:#25D366;color:#fff">💬 WhatsApp এ কিনুন</a>
+<a href="https://wa.me/8801912425836?text=বিকাশে%20টাকা%20পাঠাইছি" style="background:#ffca28;color:#111">৪৯০ টাকা - কিনুন</a>
+</div>
+
+<script>
+let cur=0;
+let slides=document.querySelectorAll('.slide');
+let dots=document.querySelectorAll('.dot');
+function show(n){
+cur=(n+slides.length)%slides.length;
+slides.forEach((s,i)=>s.classList.toggle('active',i===cur));
+dots.forEach((d,i)=>d.classList.toggle('active',i===cur));
+}
+function moveSlide(d){show(cur+d)}
+function goSlide(n){show(n)}
+setInterval(()=>{show(cur+1)},5000);
+// আঙ্গুল দিয়ে টানা - মোবাইলের জন্য
+let startX=0;
+let wrap=document.querySelector('.slider-wrap');
+wrap.addEventListener('touchstart',e=>{startX=e.touches[0].clientX});
+wrap.addEventListener('touchend',e=>{
+let endX=e.changedTouches[0].clientX;
+if(endX<startX-40) moveSlide(1);
+if(endX>startX+40) moveSlide(-1);
+});
+</script>
+
+</body>
+</html>
